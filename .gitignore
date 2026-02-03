@@ -1,0 +1,9 @@
+data_recipes/
+out/
+*.zip
+*.gz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
